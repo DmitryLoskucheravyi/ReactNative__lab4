@@ -161,30 +161,30 @@ import * as FileSystem from "expo-file-system/legacy";
 
 ## Головний екран
 
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/c4720c65-b896-425b-8186-9a58ac46ea95" />
 
 ---
 
 ## Створення папки
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/5fde5c99-dcf0-49f1-92f0-ccbf4543d977" />
 
 
 ---
 
 ## Створення файлу
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/482bec44-43fb-4a89-9e16-54b4b07bb49f" />
 
 
 ---
 
-## Редагування файлу
+## Редагування файлу & iнформація про файл
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/e26524da-b80d-4213-8bf9-8388c935f0ba" />
 
 
----
 
-## Інформація про файл
-
-
----
 
 ## Видалення файлу
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/be4795ae-e1d6-44b1-976f-83b77ed41c37" />
 
 
 ---
